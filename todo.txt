@@ -1,0 +1,3 @@
+Adding firebase to andriod 
+then to Ios
+then to  web
